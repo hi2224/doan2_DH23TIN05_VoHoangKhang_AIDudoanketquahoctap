@@ -80,7 +80,6 @@ oulad-risk/
 Yêu cầu Python 3.10 – 3.13.
 
 ```bash
-git clone https://github.com/<tai-khoan>/oulad-risk.git
 cd oulad-risk
 python -m venv .venv
 .venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate
