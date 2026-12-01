@@ -89,20 +89,6 @@ pip install -r requirements.txt
 
 Tải bộ dữ liệu OULAD và giải nén 7 file CSV vào `data/raw/`.
 
-## Lộ trình phát triển
-
-- [x] Xác định bài toán, lập đề cương
-- [x] Nghiên cứu thuật toán
-- [ ] Khảo sát dữ liệu, dựng môi trường
-- [ ] Thu thập dữ liệu và phân tích khám phá (EDA)
-- [ ] Tiền xử lý dữ liệu
-- [ ] Feature Engineering và mô hình baseline
-- [ ] Huấn luyện mô hình chính
-- [ ] Tinh chỉnh siêu tham số
-- [ ] Xây dựng web demo
-- [ ] Đánh giá, kiểm thử, đóng gói
-- [ ] Báo cáo và bảo vệ
-
 ## Tác giả
 
 **Võ Hoàng Khang** – MSSV 234923, Khoa Công nghệ thông tin, Trường Đại học Nam Cần Thơ
