@@ -1,0 +1,26 @@
+# Dữ liệu (OULAD ~450 MB; tải theo README)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/synthetic/
+
+# Mô hình và kết quả sinh ra khi chạy
+models/*.joblib
+reports/*
+!reports/figures/
+reports/figures/*
+!reports/figures/.gitkeep
+
+# Môi trường
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
