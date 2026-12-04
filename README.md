@@ -44,7 +44,7 @@ Nguồn: [Kaggle – OULAD](https://www.kaggle.com/datasets/mexwell/open-univers
 3. **Feature Engineering:** tổng lượt truy cập, số ngày hoạt động, xu hướng truy cập theo tuần, lượt truy cập theo loại tài nguyên, tỷ lệ nộp bài, điểm trung bình, tỷ lệ nộp trễ…
 4. **Mô hình:** Logistic Regression (baseline), Random Forest, XGBoost, MLP.
 5. **Tinh chỉnh:** RandomizedSearchCV / Optuna kết hợp Stratified K-Fold.
-6. **Đánh giá:** chia dữ liệu theo thời gian (train trên các lớp năm 2013, test trên các lớp năm 2014) để tránh rò rỉ dữ liệu.
+6. **Chia dữ liệu:** Test là kỳ mới nhất (2014J) để mô phỏng dự đoán cho khóa sau; các kỳ 2013B, 2013J, 2014B chia 80/20 thành Train/Validation theo sinh viên (StratifiedGroupKFold, phân tầng theo học phần × nguy cơ) để tránh rò rỉ dữ liệu.
 7. **Giải thích và gợi ý:** SHAP, Permutation Importance, gợi ý dựa trên luật và hành vi của nhóm học tốt, phân nhóm học tập bằng K-Means.
 
 ## Công nghệ

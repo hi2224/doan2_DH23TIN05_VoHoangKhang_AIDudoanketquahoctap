@@ -1,0 +1,21 @@
+﻿Bảng,Thao tác,Trước,Sau,Đơn vị,Ghi chú
+studentInfo,Xóa bản ghi trùng khóa,32593,32593,dòng,
+studentInfo,Sửa nhãn imd_band '10-20' → '10-20%',3516,0,ô sai nhãn,
+studentInfo,imd_band thiếu → 'Unknown',1111,0,ô thiếu,giữ thành nhóm riêng vì tỷ lệ nguy cơ khác (34.3%)
+studentRegistration,Xóa bản ghi trùng khóa,32593,32593,dòng,
+studentRegistration,date_registration thiếu → trung vị lượt mở lớp,45,0,ô thiếu,gắn cờ reg_date_imputed
+studentRegistration,Xóa ngày hủy không khớp final_result,9,0,bản ghi,
+studentRegistration,Gắn cờ Withdrawn không có ngày hủy,93,93,bản ghi,giữ lại
+studentRegistration,Ngày đăng ký sau ngày hủy → gán bằng ngày hủy,21,0,bản ghi,trong đó 21 ô do điền trung vị
+studentRegistration,Gắn cờ rút trước ngày bắt đầu (date_unregistration ≤ 0),3089,3089,bản ghi,30.4% nhóm Withdrawn
+assessments,Ngày thi thiếu → ngày kết thúc học phần,11,0,ô thiếu,
+studentAssessment,Xóa lượt nộp trùng,173912,173912,dòng,
+studentAssessment,Loại lượt nộp không có bài đánh giá tương ứng,173912,173912,dòng,
+studentAssessment,Loại lượt nộp của sinh viên không đăng ký lượt mở lớp đó,173912,173912,dòng,
+studentAssessment,"Điểm ngoài 0–100 → cắt về [0, 100]",0,0,ô,
+studentAssessment,Gắn cờ điểm thiếu (giữ NaN),173,173,ô,không tính vào điểm trung bình
+vle,"Bỏ cột week_from, week_to (thiếu 82%)",2,0,cột,
+studentVle,Gộp dòng trùng khóa (cộng sum_click),10655280,8459320,dòng,"giảm 2,195,960 dòng"
+studentVle,Loại dòng của sinh viên không có trong studentInfo,8459320,8459320,dòng,
+studentVle,Loại dòng có id_site không thuộc đúng học phần/kỳ trong vle,8459320,8459320,dòng,
+studentVle,"Cắt sum_click tại P99,9 = 102 (tính trên kỳ Train)",9515,0,dòng vượt ngưỡng,

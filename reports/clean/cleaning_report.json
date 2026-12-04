@@ -1,0 +1,95 @@
+{
+  "so_dong_truoc": {
+    "courses": 22,
+    "assessments": 206,
+    "vle": 6364,
+    "studentInfo": 32593,
+    "studentRegistration": 32593,
+    "studentAssessment": 173912,
+    "studentVle": 10655280
+  },
+  "so_dong_sau": {
+    "courses": 22,
+    "assessments": 206,
+    "vle": 6364,
+    "studentInfo": 32593,
+    "studentRegistration": 32593,
+    "studentAssessment": 173912,
+    "studentVle": 8459320
+  },
+  "nguong_cat_sum_click": {
+    "gia_tri": 102.0,
+    "phan_vi": 0.999,
+    "tinh_tren_ky": [
+      "2013B",
+      "2013J",
+      "2014B"
+    ]
+  },
+  "kiem_tra": {
+    "studentInfo khớp 1–1 studentRegistration": true,
+    "Mọi bài đánh giá thuộc một lượt mở lớp trong courses": true,
+    "Mọi id_assessment trong studentAssessment có trong assessments": true,
+    "Mọi lượt nộp bài thuộc sinh viên đã đăng ký lượt mở lớp đó": true,
+    "Mọi id_site trong studentVle có trong vle": true,
+    "Không có ngày đăng ký sau ngày hủy": true,
+    "imd_band không còn thiếu": true,
+    "date_registration không còn thiếu": true,
+    "Ngày bài đánh giá không còn thiếu": true
+  },
+  "chia_tap": {
+    "cach_chia": "Test = 2014J; Train/Validation = StratifiedGroupKFold 5 fold theo id_student, phan tang code_module x at_risk; fold 0 = Validation giu rieng, CV o G3.2 tren fold 1-4",
+    "ky_test": [
+      "2014J"
+    ],
+    "ky_train_val": [
+      "2013B",
+      "2013J",
+      "2014B"
+    ],
+    "seed": 42,
+    "fold_validation": 0,
+    "fold_cv": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "so_ban_ghi": {
+      "train": 17092,
+      "test": 11260,
+      "val": 4241
+    },
+    "so_sinh_vien": {
+      "test": 10670,
+      "train": 15775,
+      "val": 3945
+    },
+    "ty_le_nguy_co": {
+      "test": 0.5154,
+      "train": 0.5366,
+      "val": 0.5265
+    },
+    "so_ban_ghi_moi_fold": {
+      "0": 4241,
+      "1": 4273,
+      "2": 4239,
+      "3": 4293,
+      "4": 4287
+    },
+    "sv_test_tung_hoc_truoc": 1605,
+    "kiem_tra": {
+      "Không sinh viên nào vừa ở Train vừa ở Validation": true,
+      "Mỗi sinh viên chỉ thuộc 1 fold": true,
+      "Test chỉ gồm kỳ 2014J, Train/Validation không có 2014J": true,
+      "Cả 7 học phần có mặt ở Train, Validation và Test": true
+    }
+  },
+  "dang_ky_rut_hoc": {
+    "withdrawn_khong_co_ngay_huy": 93,
+    "co_ngay_huy_khong_phai_withdrawn": 9,
+    "ngay_dang_ky_dien_trung_vi": 45,
+    "ngay_dang_ky_sau_ngay_huy_da_sua": 21,
+    "rut_truoc_ngay_bat_dau": 3089
+  }
+}
